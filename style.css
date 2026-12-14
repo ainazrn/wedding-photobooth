@@ -2,3 +2,22 @@
 
 /* Photo preview matches the supplied artwork openings. */
 .viewfinder{aspect-ratio:475/304}
+
+/* Burgundy and white, matching the supplied fixed photostrip. */
+:root{color:#fff;background:#78151c}
+body{background:radial-gradient(ellipse at top,#a32932 0,transparent 65%),#78151c}
+.eyebrow{color:#f0c8cb}
+h1{font-family:'Great Vibes','Snell Roundhand','Apple Chancery','Brush Script MT',cursive;font-size:clamp(58px,9vw,88px);font-weight:400;line-height:1.2;margin:18px 0}
+h1 i{color:#fff;font-style:normal}
+header p,.note,footer{color:#f3d9dc}
+.viewfinder{background:#461015;border-color:#e8aeb5;box-shadow:0 20px 60px #30000855}
+#placeholder{color:#f4dadd}
+.badge{background:#5b1019d9;color:#fff}
+button,select{background:#fff;color:#78151c;border-color:#fff}
+button.secondary{background:transparent;color:#fff;border-color:#e8b1b7}
+button:not(:disabled):hover{background:#f7e4e7;color:#67121a}
+button:focus-visible,select:focus-visible{outline-color:#f2aeb8}
+#thumbnails img{border-color:#fff}
+#result{box-shadow:0 12px 30px #30000870}
+footer span{color:#fff}
+@media print{body{background:#fff!important}}

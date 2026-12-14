@@ -42,3 +42,5 @@ CHECK BEFORE THE EVENT
 Test camera permission, front/back switching, all three countdowns, retake, Save Image, and printer paper/scaling on the actual iPad and HP printer. Physical camera and printer integration has not been tested here.
 
 UPDATE: Upload index.html, style.css, script.js AND photostrip-frame.png to the photobooth repository. Do not upload into the older wedding-camera repository. QR remains unconnected in this draft.
+
+RED & WHITE THEME: Website burgundy #78151C with white text/buttons. Hafiy & Aina uses Great Vibes from Google Fonts, with system cursive fallbacks if unavailable. The supplied photostrip image is unchanged. Upload all four website files.
